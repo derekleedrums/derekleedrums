@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/Website%2FBlog-artandscienceofcoding.com-%238cd2d5" alt="artandscienceofcoding.com"/>
   </a>
 
-  <a href="https://www.linkedin.com/in/theextremeprogrammer/">
+  <a href="https://www.linkedin.com/in/derekleedrums/">
     <img src="https://img.shields.io/badge/-LinkedIn-%233781da" alt="LinkedIn"/>
   </a>
 
